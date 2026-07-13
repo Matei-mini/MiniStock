@@ -1,2 +1,42 @@
+# Rider / IntelliJ
 .idea/
 *.iml
+
+# Visual Studio
+.vs/
+
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# User-specific files
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+packages/
+*.nupkg
+
+# Logs
+*.log
+
+# Test results
+TestResults/
+
+# Coverage
+coverage/
+*.coverage
+*.coveragexml
+
+# Publish output
+publish/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code (dacă îl folosești ocazional)
+.vscode/
